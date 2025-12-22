@@ -1,16 +1,41 @@
-## Hi there 👋
+<h2 alig="center"><b>Sort of AI Engineer, Currently at Uni</b></h2>
+<h2 alig="center"><b>I have to philosophies</b></h2>
 
-<!--
-**csalas-alarcon/csalas-alarcon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="left">
+  <picture>
+    <img src="./assets/1.png" width="500"/>
+  </picture>
+  <picture>
+    <img src="-/assets/2.png" width="500"/>
+  </picture>
 
-Here are some ideas to get you started:
+  
+<h2 align="center"><b>Metrics</b></h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <picture>
+    <img src="./assets/metrics/base.svg"/>
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <img src="./assets/metrics/languages.svg"/>
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <img src="./assets/metrics/habits.svg"/>
+  </picture>
+</div>
+
+<h3 align="center"><b>Contact</b></h3>
+<div align="center">
+    <a href="https://github.com/csalas-alacon">
+        <img width="200" height="200" src="./assets/profile.png"></img>
+    </a>
+</div>
+<p align="center"><code>csalas0821@gmail.com</code></p>
+
+<p align="right"><i>Love really dark Choco!</i></p>
