@@ -6,7 +6,7 @@
     <img src="./assets/1.png" width="500"/>
   </picture>
   <picture>
-    <img src="-/assets/2.png" width="500"/>
+    <img src="./assets/2.png" width="500"/>
   </picture>
 
   
