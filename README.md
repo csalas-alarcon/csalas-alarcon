@@ -2,6 +2,6 @@
 
 <div align="left">
   <picture>
-    <img src="./assets/1.png"/>
+    <img src="./assets/1.jpg"/>
   </picture>
 </div>
